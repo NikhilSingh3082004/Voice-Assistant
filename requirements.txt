@@ -1,0 +1,8 @@
+pyttsx3
+SpeechRecognition
+pyjokes
+pywhatkit
+pyautogui
+feedparser
+PyAudio
+requests
